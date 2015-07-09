@@ -1,10 +1,10 @@
 Welcome to the tsWxGTUI_PyVx_Repository wiki!
 
-   +----+----+  TeamSTARS "tsWxGTUI_PyVx" Toolkit
-   | ts | Wx |      with Python 2x & Python 3x based
-   +----+----+         Command Line Interface (CLI)
-   | G T U I |      and "Curses"-based "wxPython"-style, 
-   +---------+         Graphical-Text User Interface (GUI)
++----+----+  TeamSTARS "tsWxGTUI_PyVx" Toolkit
+| ts | Wx |      with Python 2x & Python 3x based
++----+----+         Command Line Interface (CLI)
+| G T U I |      and "Curses"-based "wxPython"-style,
++---------+         Graphical-Text User Interface (GUI)
 
 1. Purpose
 
