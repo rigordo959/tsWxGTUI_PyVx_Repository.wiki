@@ -1,14 +1,10 @@
 Welcome to the tsWxGTUI_PyVx_Repository wiki!
 
-+----+----+  TeamSTARS "tsWxGTUI_PyVx" Toolkit
-| ts | Wx |      with Python 2x & Python 3x based
-+----+----+         Command Line Interface (CLI)
-| G T U I |      and "Curses"-based "wxPython"-style,
-+---------+         Graphical-Text User Interface (GUI)
-
 1. Purpose
 
-   The "tsWxGTUI" Toolkit provides a collection of building-block components, tools, utilities, and tests for creating, enhancing, troubleshooting, maintaining and supporting application programs that are suitable for embedded systems.
+   The TeamSTARS "tsWxGTUI_PyVx" Toolkit provides recipients with both a Python 2x & Python 3x based Command Line Interface (CLI) and with a "Curses"-based "wxPython"-style, Graphical-Text User Interface (GUI).
+
+   It provides a collection of building-block components, tools, utilities, and tests for creating, enhancing, troubleshooting, maintaining and supporting application programs that are suitable for embedded systems.
 
 2. Application Programs
 
